@@ -1,0 +1,6 @@
+---
+name: lumir_backend
+description: |
+  Debug schedule for the podman backend development
+schedule:
+    - sles4sap/lumir_backend
